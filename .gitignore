@@ -1,0 +1,35 @@
+
+# Confidential environment credentials
+environments/*.env
+
+# Generated execution evidence
+reports/
+screenshots/
+logs/
+target/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.studio-db/
+
+# Confidential configurations and local data
+environments/*.properties
+config/*.properties
+*.bak
+.env
+.env.*
+*.env
+test-data/
+catalogue.csv
+
+# Generated inspection and evidence
+dashboard-evidence/
+dashboard-inspection/
+Dashboard-Inspection.txt
+
+# IDE and temporary files
+.idea/
+.vscode/
+*.iml
+*.log
+*.class
